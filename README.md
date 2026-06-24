@@ -1,4 +1,4 @@
-# Hi, I'm an1kens
+# Hi, I'm Anika
 
 I build interactive, computer-vision-driven experiences and simulations. My work spans real-time webcam hand-tracking, generative art, and agent-based modeling.
 
