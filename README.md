@@ -2,7 +2,7 @@
 
 <p align="center">Things I’ve built. Most of them run right in your browser.</p>
 
-| Project | | |
+| Project | What it is | Links |
 |---|---|---|
 | **[Flowers](https://an1kens.github.io/flowers/)** | Grow a bouquet of hand-drawn flowers with your hands, through the webcam | [play](https://an1kens.github.io/flowers/) · [code](https://github.com/an1kens/flowers) |
 | **[Wordle Solver](https://an1kens.github.io/wordle-solver/)** | Watch information theory solve any Wordle, or get help with today’s | [play](https://an1kens.github.io/wordle-solver/) · [code](https://github.com/an1kens/wordle-solver) |
